@@ -1,0 +1,59 @@
+{
+    "overall_status": "NO DRIFT",
+    "drift_count": 0,
+    "timestamp": "2026-12-04 21:37:11",
+    "scan_type": "Automatic",
+    "scan_results": [
+        {
+            "field": "Operating System",
+            "baseline_val": "Windows 11",
+            "current_val": "Windows 11",
+            "status": "UNCHANGED",
+            "details": "Configuration value matches baseline."
+        },
+        {
+            "field": "OS Version",
+            "baseline_val": "10.0.26200",
+            "current_val": "10.0.26200",
+            "status": "UNCHANGED",
+            "details": "Configuration value matches baseline."
+        },
+        {
+            "field": "Hostname",
+            "baseline_val": "LAPTOP-HRH78P7N",
+            "current_val": "LAPTOP-HRH78P7N",
+            "status": "UNCHANGED",
+            "details": "Configuration value matches baseline."
+        },
+        {
+            "field": "Processor",
+            "baseline_val": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+            "current_val": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+            "status": "UNCHANGED",
+            "details": "Configuration value matches baseline."
+        },
+        {
+            "field": "Local User Accounts",
+            "baseline_val": "Administrator, CodexSandboxOffline, CodexSandboxOnline, DefaultAccount, Guest, WDAGUtilityAccount, lenovo",
+            "current_val": "Administrator, CodexSandboxOffline, CodexSandboxOnline, DefaultAccount, Guest, WDAGUtilityAccount, lenovo",
+            "status": "UNCHANGED",
+            "details": "All local accounts match baseline."
+        }
+    ],
+    "current_data": {
+        "Operating System": "Windows 11",
+        "OS Version": "10.0.26200",
+        "Hostname": "LAPTOP-HRH78P7N",
+        "Processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+        "Local User Accounts": [
+            "Administrator",
+            "CodexSandboxOffline",
+            "CodexSandboxOnline",
+            "DefaultAccount",
+            "Guest",
+            "WDAGUtilityAccount",
+            "lenovo"
+        ],
+        "Timestamp": "2026-12-04 21:37:11"
+    }
+}

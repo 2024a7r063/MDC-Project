@@ -1,0 +1,19 @@
+{
+    "Operating System": "Windows 11",
+    "OS Version": "10.0.26200",
+    "Hostname": "LAPTOP-HRH78P7N",
+    "Processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "Local User Accounts": [
+        "Administrator",
+        "CodexSandboxOffline",
+        "CodexSandboxOnline",
+        "DefaultAccount",
+        "Guest",
+        "WDAGUtilityAccount",
+        "lenovo"
+    ],
+    "Timestamp": "2026-12-04 21:32:45",
+    "Monitored File": null,
+    "Monitored Files": null,
+    "Monitored Folder": null
+}

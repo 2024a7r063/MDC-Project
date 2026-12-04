@@ -1,0 +1,11 @@
+{
+    "auto_scan_enabled": true,
+    "realtime_watch": true,
+    "windows_notifications_enabled": true,
+    "scan_interval_minutes": 1,
+    "monitored_file_path": "",
+    "monitored_files": [],
+    "monitored_folder": "",
+    "last_auto_scan": "2026-12-04 21:37:11",
+    "active_alert": null
+}
